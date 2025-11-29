@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swiggy Clone</title>
+    <link rel="shortcut icon" href="./img/main-logo.png" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="main">
+      <!-- Header -->
+      <section id="header" class="header">
+        <a href="/" class="header-left">
+          <img class="logo" src="./img/logo.avif" alt="" />
+        </a>
+        <div class="header-right">
+          <a
+            href="https://www.swiggy.com/corporate/"
+            target="_blank"
+            rel="noopener"
+            class="headtit"
+            >Swiggy Corporate</a
+          >
+          <a
+            href="https://partner.swiggy.com/login#/swiggy"
+            target="_blank"
+            rel="noopener"
+            class="headtit"
+            >Partner with us</a
+          >
+          <div class="getapp">
+            <a href="#app"
+              ><button class="getapptext btn">Get the App</button></a
+            >
+            <i class="fa-solid fa-arrow-down getapp-arrow"></i>
+          </div>
+          <a href=""><button class="signin btn">Sign in</button></a>
+        </div>
+      </section>
+
+      <!-- Home Page -->
+      <section id="homepage" class="homepage">
+        <div class="title">
+          <h1 class="tit-lone">Order food & groceries. Discover</h1>
+          <h1 class="title-ltwo">best restaurants. Swiggy it!</h1>
+        </div>
+        <div class="search">
+          <div class="location sear">
+            <i class="fa-solid fa-location-dot pin-img fonti"></i>
+            <input
+              class="loc-input inp"
+              type="text"
+              placeholder="Enter your delivery location"
+            />
+            <i class="fa-solid fa-angle-down arr-img fonti"></i>
+          </div>
+          <div class="restaurent sear">
+            <input
+              class="res-input inp"
+              type="text"
+              placeholder="Search for restaurent, item or more"
+            />
+            <i class="fa-solid fa-magnifying-glass sear-img fonti"></i>
+          </div>
+        </div>
+        <!-- Cards -->
+        <div class="cards">
+          <!-- card1 -->
+          <a
+            href="https://www.swiggy.com/restaurants"
+            target="_blank"
+            rel="noopener"
+            class="card-child"
+          >
+            <h1 class="card-title cdtit">Food Delivery</h1>
+            <h1 class="card-subtit cdtit">From Restaurents</h1>
+            <div class="card-off-bg">
+              <p class="card-off cdtit">Upto 60% off</p>
+            </div>
+            <div class="card-bot">
+              <div class="arrow">
+                <i class="fa-solid fa-arrow-down card-arrow"></i>
+              </div>
+              <div class="cardpic">
+                <img
+                  src="./img/c1.png"
+                  alt="card1 bottom image"
+                  class="cardimage"
+                />
+              </div>
+            </div>
+          </a>
+          <!-- card2 -->
+          <a
+            href="https://www.swiggy.com/instamart?entryId=1234&entryName=mainTileEntry4&v=1"
+            target="_blank"
+            rel="noopener"
+            class="card-child"
+          >
+            <h1 class="card-title cdtit">Instamart</h1>
+            <h1 class="card-subtit cdtit">Instant Grocery</h1>
+            <div class="card-off-bg">
+              <p class="card-off cdtit">Upto 60% off</p>
+            </div>
+            <div class="card-bot">
+              <div class="arrow">
+                <i class="fa-solid fa-arrow-down card-arrow"></i>
+              </div>
+              <div class="cardpic">
+                <img
+                  src="./img/c2.png"
+                  alt="card1 bottom image"
+                  class="cardimage"
+                />
+              </div>
+            </div>
+          </a>
+          <!-- card3 -->
+          <a
+            href="https://www.swiggy.com/dineout"
+            target="_blank"
+            rel="noopener"
+            class="card-child"
+          >
+            <h1 class="card-title cdtit">DineOut</h1>
+            <h1 class="card-subtit cdtit">Eat our & save more</h1>
+            <div class="card-off-bg">
+              <p class="card-off cdtit">Upto 50% off</p>
+            </div>
+            <div class="card-bot">
+              <div class="arrow">
+                <i class="fa-solid fa-arrow-down card-arrow"></i>
+              </div>
+              <div class="cardpic">
+                <img
+                  src="./img/c3.png"
+                  alt="card1 bottom image"
+                  class="cardimage"
+                />
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="leftpic">
+          <img src="./img/left.avif" alt="" class="leftimage" />
+        </div>
+
+        <div class="rightpic">
+          <img src="./img/right.avif" alt="" class="rightimage" />
+        </div>
+      </section>
+    </div>
+
+    <!-- Features section -->
+    <section id="features" class="features">
+      <!-- Food features -->
+      <div class="foods">
+        <div class="bestfoods">
+          <h1 class="bf-title">Order our best food options</h1>
+          <div class="bf-images">
+            <a
+              href="https://www.swiggy.com/collections/83639?collection_id=83639&search_context=biryani&tags=layout_CCS_Biryani&type=rcv2"
+              target="_blank"
+              rel="noopener"
+              ><img src="./img/foods/Biryani.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80463?collection_id=80463&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Noodles.avif" alt="" class="bf-img" />
+            </a>
+            <a
+              href="https://www.swiggy.com/collections/83655?collection_id=83655&tags=layout_CCS_Cake&type=rcv2"
+              target="_blank"
+              rel="noopener"
+              ><img src="./img/foods/Cake.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80424?collection_id=80424&tags=layout_CCS_Dosa&type=rcv2"
+              target="_blank"
+              rel="noopener"
+              ><img src="./img/foods/Dosa.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80477?collection_id=80477&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Parotta.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80461?collection_id=80461&tags=layout_CCS_Momos&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Momo.avif" alt="" class="bf-img" />
+            </a>
+
+            <a
+              href="https://www.swiggy.com/collections/83631?collection_id=83631&search_context=pizza&tags=layout_CCS_Pizza&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Pizza.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80425?collection_id=80425&type=rcv2"
+              target="_blank"
+              rel="noopener"
+              ><img src="./img/foods/Vada.avif" alt="" class="bf-img"
+            /></a>
+
+            <a
+              href="https://www.swiggy.com/collections/80435?collection_id=80435&tags=layout_CCS_PureVeg&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Pure Veg.avif" alt="" class="bf-img" />
+            </a>
+
+            <a
+              href="https://www.swiggy.com/collections/83640?collection_id=83640&tags=layout_CCS_IceCreams&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Ice Cream.avif" alt="" class="bf-img" />
+            </a>
+
+            <a
+              href="https://www.swiggy.com/collections/83669?collection_id=83669&tags=layout_CCS_Rolls&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Rolls.avif" alt="" class="bf-img" />
+            </a>
+
+            <a
+              href="https://www.swiggy.com/collections/80451?collection_id=80451&type=rcv2"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./img/foods/Kebab.avif" alt="" class="bf-img" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instamart -->
+      <div class="foods">
+        <div class="bestfoods">
+          <h1 class="bf-title">Shop groceries on Instamart</h1>
+          <div class="bf-images">
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Fresh%20Vegetables"
+              target="_blank"
+              rel="noopener"
+              ><div class="insta-group">
+                <img src="./img/instamart/vegies.avif" alt="" class="ins-img" />
+                <p class="insta-name">Fresh Vegetables</p>
+              </div></a
+            >
+
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Fresh%20Fruits"
+              target="_blank"
+              rel="noopener"
+              ><div class="insta-group">
+                <img src="./img/instamart/coco.avif" alt="" class="ins-img" />
+                <p class="insta-name">Fresh Fruits</p>
+              </div></a
+            >
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Dairy,%20Bread%20and%20Eggs"
+              target="_blank"
+              rel="noopener"
+              ><div class="insta-group">
+                <img src="./img/instamart/bread.avif" alt="" class="ins-img" />
+                <p class="insta-name">Dairy, Bread and Eggs</p>
+              </div></a
+            >
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Rice,%20Atta%20and%20Dals"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="insta-group">
+                <img src="./img/instamart/atta.avif" alt="" class="ins-img" />
+                <p class="insta-name">Rice, Atta and Dals</p>
+              </div></a
+            >
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Masalas%20and%20Dry%20Fruits"
+              target="_blank"
+              rel="noopener"
+              ><div class="insta-group">
+                <img src="./img/instamart/nuts.avif" alt="" class="ins-img" />
+                <p class="insta-name">Masalas and Dry Fruits</p>
+              </div></a
+            >
+            <a
+              href="https://www.swiggy.com/instamart/category-listing?categoryName=Munchies"
+              target="_blank"
+              rel="noopener"
+              ><div class="insta-group">
+                <img src="./img/instamart/lays.avif" alt="" class="ins-img" />
+                <p class="insta-name">Munchies</p>
+              </div></a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Dining -->
+      <div class="dine">
+        <div class="dinecardpar">
+          <h1 class="dinetopic">Discover best restaurants on Dineout</h1>
+          <div class="dinecardparent">
+            <!-- Card 1 -->
+            <a
+              href="https://www.swiggy.com/restaurants/1076395/dineout"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="dinecard">
+                <div class="dinetop">
+                  <img src="./img/dine/krishna.webp" alt="" class="restimg" />
+                  <div class="dinename">
+                    <h1 class="resttit">Shri Gowri Krishnaa</h1>
+                    <div class="star">
+                      <div class="icon">
+                        <i class="fa-solid fa-star fontstar"></i>
+                      </div>
+                      <p class="txt">4.5</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="dinebot">
+                  <div class="foodprice">
+                    <p class="lef">South Indian . Desserts</p>
+                    <p class="rig">₹1000 for two</p>
+                  </div>
+                  <div class="locdis">
+                    <p class="lef">Gopalapuram, Chennai</p>
+                    <p class="rig">6.5 km</p>
+                  </div>
+                  <div class="tabbook">
+                    <img src="./img/tabkebook.avif" alt="" class="dine-img" />
+                    <h6>Table booking</h6>
+                  </div>
+                  <div class="butt1">
+                    <div class="firstbutt">
+                      <div class="buttlef">
+                        <img src="./img/off.avif" alt="" class="dine-off" />
+                        <p>Flat 10% off on walk-in</p>
+                      </div>
+                      <p class="buttrig">+ 1 more</p>
+                    </div>
+                  </div>
+                  <div class="butt2">
+                    <div class="secondbutt">
+                      <p class="butttext">Upto 10% off with bank offers</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+            <!-- Card 2 -->
+
+            <a
+              href="https://www.swiggy.com/restaurants/578887/dineout"
+              target="_blank"
+              rel="noopener"
+              ><div class="dinecard">
+                <div class="dinetop">
+                  <img src="./img/dine/viraasat.webp" alt="" class="restimg" />
+                  <div class="dinename">
+                    <h1 class="resttit">Viraasat</h1>
+                    <div class="star">
+                      <div class="icon">
+                        <i class="fa-solid fa-star fontstar"></i>
+                      </div>
+                      <p class="txt">4.3</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="dinebot">
+                  <div class="foodprice">
+                    <p class="lef">Continental . North Indian</p>
+                    <p class="rig">₹800 for two</p>
+                  </div>
+                  <div class="locdis">
+                    <p class="lef">Vepery, Chennai</p>
+                    <p class="rig">2.3 km</p>
+                  </div>
+                  <div class="tabbook">
+                    <img src="./img/tabkebook.avif" alt="" class="dine-img" />
+                    <h6>Table booking</h6>
+                  </div>
+                  <div class="butt2">
+                    <div class="secondbutt">
+                      <p class="butttext">Upto 10% off with bank offers</p>
+                    </div>
+                  </div>
+                </div>
+              </div></a
+            >
+
+            <!-- Card 3 -->
+            <a
+              href="https://www.swiggy.com/restaurants/708604/dineout"
+              target="_blank"
+              rel="noopener"
+              ><div class="dinecard">
+                <div class="dinetop">
+                  <img src="./img/dine/toscano.webp" alt="" class="restimg" />
+                  <div class="dinename">
+                    <h1 class="resttit">Toscano</h1>
+                    <div class="star">
+                      <div class="icon">
+                        <i class="fa-solid fa-star fontstar"></i>
+                      </div>
+                      <p class="txt">4.4</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="dinebot">
+                  <div class="foodprice">
+                    <p class="lef">Italian . Beverages</p>
+                    <p class="rig">₹1800 for two</p>
+                  </div>
+                  <div class="locdis">
+                    <p class="lef">Pharos Hotel, Nungambakkam, Chennai</p>
+                    <p class="rig">6.3 km</p>
+                  </div>
+                  <div class="tabbook">
+                    <img src="./img/tabkebook.avif" alt="" class="dine-img" />
+                    <h6>Table booking</h6>
+                  </div>
+                  <div class="butt1">
+                    <div class="firstbutt">
+                      <div class="buttlef">
+                        <img src="./img/off.avif" alt="" class="dine-off" />
+                        <p>Flat 25% off on pre-booking</p>
+                      </div>
+                      <p class="buttrig">+ 3 more</p>
+                    </div>
+                  </div>
+                  <div class="butt2">
+                    <div class="secondbutt">
+                      <p class="butttext">Upto 10% off with bank offers</p>
+                    </div>
+                  </div>
+                </div>
+              </div></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- App download -->
+    <section class="app" id="app">
+      <img src="./img/app.avif" alt="" class="app-img" />
+    </section>
+
+    <!-- Delivery Details -->
+    <div class="delivery">
+      <div class="fooddel">
+        <h1 class="foodtopic">Cities with food delivery</h1>
+        <div class="buttons">
+          <p class="but">Order food online in Banglore</p>
+          <p class="but">Order food online in Gurgaon</p>
+          <p class="but">Order food online in Hyderabad</p>
+          <p class="but">Order food online in Delhi</p>
+          <p class="but">Order food online in Mumbai</p>
+          <p class="but">Order food online in Pune</p>
+          <p class="but">Order food online in Kolkatta</p>
+          <p class="but">Order food online in Chennai</p>
+          <p class="but">Order food online in Ahmedabad</p>
+          <p class="but">Order food online in Chandigarh</p>
+          <p class="but">Order food online in Jaipur</p>
+          <div class="butsho">
+            <p>Show More</p>
+            <i class="fa-solid fa-angle-down arr-img"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="delivery">
+      <div class="fooddel">
+        <h1 class="foodtopic">Cities with grocery delivery</h1>
+        <div class="buttons">
+          <p class="but">Order grocery delivery in Banglore</p>
+          <p class="but">Order grocery delivery in Gurgaon</p>
+          <p class="but">Order grocery delivery in Hyderabad</p>
+          <p class="but">Order grocery delivery in Delhi</p>
+          <p class="but">Order grocery delivery in Mumbai</p>
+          <p class="but">Order grocery delivery in Pune</p>
+          <p class="but">Order grocery delivery in Kolkatta</p>
+          <p class="but">Order grocery delivery in Chennai</p>
+          <p class="but">Order grocery delivery in Ahmedabad</p>
+          <p class="but">Order grocery delivery in Chandigarh</p>
+          <p class="but">Order grocery delivery in Jaipur</p>
+          <div class="butsho">
+            <p>Show More</p>
+            <i class="fa-solid fa-angle-down arr-img"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-parent">
+      <div class="footer">
+        <div class="foottop">
+          <div class="ftchild">
+            <div class="footlogo">
+              <a href="/"><img src="./img/footerpic.svg" alt="" /></a>
+              <p class="copyright">© 2025 Swiggy Limited</p>
+            </div>
+            <div class="footcomp">
+              <h1 class="foottit">Company</h1>
+              <a
+                href="https://careers.swiggy.com/#/"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">About Us</p></a
+              >
+
+              <a
+                href="https://www.swiggy.com/corporate/"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Swiggy Corporate</p></a
+              >
+
+              <a
+                href="https://careers.swiggy.com/#/"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Careers</p></a
+              >
+
+              <a
+                href="https://careers.swiggy.com/#/"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Team</p></a
+              >
+
+              <a
+                href="https://www.swiggy.com/swiggy-super"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Swiggy One</p></a
+              >
+
+              <a
+                href="https://www.swiggy.com/instamart"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Swiggy Instamart</p></a
+              >
+
+              <a
+                href="https://www.swiggy.com/dineout"
+                target="_blank"
+                rel="noopener"
+                ><p class="footpara">Swiggy Dineout</p></a
+              >
+
+              <a href="https://mini.store/" target="_blank" rel="noopener"
+                ><p class="footpara">Minis</p></a
+              >
+
+              <a href="https://pyng.co.in/" target="_blank" rel="noopener"
+                ><p class="footpara">Pyng</p></a
+              >
+            </div>
+            <div class="footcont">
+              <div class="cont">
+                <h1 class="foottit">Contact us</h1>
+                <a href="https://www.swiggy.com/support" target="_blank" rel="noopener"
+                  ><p class="footpara">Help & Support</p></a
+                >
+
+                <a href="https://partner.swiggy.com/login#/swiggy" target="_blank" rel="noopener"
+                  ><p class="footpara">Partner With Us</p></a
+                >
+
+                <a href="https://ride.swiggy.com/" target="_blank" rel="noopener"
+                  ><p class="footpara">Ride With Us</p></a
+                >
+              </div>
+              <div class="legal">
+                <h1 class="foottit">Legal</h1>
+                <a href="https://www.swiggy.com/terms-and-conditions" target="_blank" rel="noopener"
+                  ><p class="footpara">Terms & Conditions</p></a
+                >
+
+                <a href="https://www.swiggy.com/cookie-policy" target="_blank" rel="noopener"
+                  ><p class="footpara">Cookie Policy</p></a
+                >
+
+                <a href="https://www.swiggy.com/privacy-policy" target="_blank" rel="noopener"
+                  ><p class="footpara">Privacy Policy</p></a
+                >
+              </div>
+            </div>
+            <div class="footcity">
+              <h1 class="foottit">Available in</h1>
+              <p class="footpara">Banglore</p>
+              <p class="footpara">Gurgaon</p>
+              <p class="footpara">Hyderabad</p>
+              <p class="footpara">Delhi</p>
+              <p class="footpara">Mumbai</p>
+              <p class="footpara">Pune</p>
+              <select name="city" id="city" class="city">
+                <option value="">685 cities</option>
+                <option value="">Coimbatore</option>
+                <option value="">Mumbai</option>
+                <option value="">Chennai</option>
+                <option value="">Bombay</option>
+                <option value="">Hyderabad</option>
+                <option value="">Delhi</option>
+              </select>
+            </div>
+            <div class="footlink">
+              <div class="life">
+                <h1 class="foottit">Life at Swiggy</h1>
+                <a href="https://blog.swiggy.com/" target="_blank" rel="noopener"><p class="footpara">Explore With Swiggy</p></a>
+                
+                <a href="https://blog.swiggy.com/category/swiggy-restaurant-awards/" target="_blank" rel="noopener"><p class="footpara">Swiggy News</p></a>
+                
+                <a href="https://blog.swiggy.com/category/snackables/campaigns/" target="_blank" rel="noopener"><p class="footpara">Snackables</p></a>
+                
+              </div>
+              <div class="link">
+                <h1 class="foottit">Social Links</h1>
+                <div class="social-icons">
+                  <a href="https://www.linkedin.com/company/swiggy-in/" target="_blank" rel="noopener"><img
+                    class="footsocial-icon"
+                    src="./img/social/linkedin.svg"
+                    alt=""
+                  /></a>
+                  
+                  <a href="https://www.instagram.com/swiggyindia/?hl=en" target="_blank" rel="noopener">
+                  <img
+                    class="footsocial-icon"
+                    src="./img/social/insta.svg"
+                    alt=""
+                  />
+                  </a>
+                  <a href="https://www.facebook.com/swiggy.in/" target="_blank" rel="noopener">
+                  <img
+                    class="footsocial-icon"
+                    src="./img/social/fb.svg"
+                    alt=""
+                  />
+                  </a>
+                  <a href="https://in.pinterest.com/swiggyindia/" target="_blank" rel="noopener">
+                  <img
+                    class="footsocial-icon"
+                    src="./img/social/pint.svg"
+                    alt=""
+                  />
+                  </a>
+                  <a href="https://x.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank" rel="noopener">
+                  <img
+                    class="footsocial-icon"
+                    src="./img/social/twit.svg"
+                    alt=""
+                  />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="footbot">
+          <h1 class="foottxt">
+            For better experience, download the Swiggy app now
+          </h1>
+          <div class="app-download">
+            <a href="https://apps.apple.com/in/app/swiggy-food-instamart-dineout/id989540920" target="_blank" rel="noopener">
+            <div class="app-apple">
+              <img src="./img/applestore.avif" alt="" class="download-img" />
+            </div>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader" target="_blank" rel="noopener">
+            <div class="app-gplay">
+              <img src="./img/playstore.png" alt="" class="download-img" />
+            </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
